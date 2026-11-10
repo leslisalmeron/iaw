@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+
+        body {
+            background-color: #121826;
+            color: #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            width: 100%;
+            flex: 1;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #334155;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #38bdf8;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        section {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #f1f5f9;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 10px;
+        }
+
+        /* Grid de Prácticas */
+        .grid-practicas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+        }
+
+        .card-practica {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            padding: 12px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: border-color 0.2s;
+        }
+
+        .card-practica:hover {
+            border-color: #38bdf8;
+        }
+
+        .card-practica span {
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+
+        .btn-link {
+            display: inline-block;
+            background-color: #0284c7;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn-link:hover {
+            background-color: #0369a1;
+        }
+
+        /* Lista de Implementa */
+        .list-implementa {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 12px;
+        }
+
+        .item-implementa {
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 6px;
+            padding: 12px;
+        }
+
+        .item-implementa h3 {
+            font-size: 1.1rem;
+            color: #38bdf8;
+            margin-bottom: 4px;
+        }
+
+        .item-implementa p {
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            border-top: 1px solid #334155;
+            margin-top: 10px;
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        .editable {
+            color: #f1f5f9;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Portafolio de Evidencias</h1>
+            <p class="subtitle">Desarrollo e Implementación de Aplicaciones Web</p>
+        </header>
+
+        <!-- Bloque 1: Construye -->
+        <section>
+            <h2>Construye Aplicaciones Web</h2>
+            <div class="grid-practicas">
+                <div class="card-practica">
+                    <span>Práctica 1</span>
+                    <a href="practica1.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 2</span>
+                    <a href="practica2.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 3</span>
+                    <a href="practica3.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 4</span>
+                    <a href="practica4.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 5</span>
+                    <a href="practica5.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 6</span>
+                    <a href="practica6.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 7</span>
+                    <a href="practica7.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 8</span>
+                    <a href="practica8.html" class="btn-link">Abrir</a>
+                </div>
+                <div class="card-practica">
+                    <span>Práctica 9</span>
+                    <a href="practica9.html" class="btn-link">Abrir</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloque 2: Implementa -->
+        <section>
+            <h2>Implementa Aplicaciones Web</h2>
+            <div class="list-implementa">
+                <div class="item-implementa">
+                    <h3>Servidores y Hosting</h3>
+                    <p>Configuración e instalación de entornos de despliegue local y en la nube.</p>
+                </div>
+                <div class="item-implementa">
+                    <h3>Bases de Datos</h3>
+                    <p>Integración y gestión de repositorios de información para proyectos web.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Alumno: <span class="editable">[Salmeron Felipe lesli Vanessa]</span> | Grupo: <span class="editable">[5CPM]</span></p>
+    </footer>
+
+</body>
+</html>
